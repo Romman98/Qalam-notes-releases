@@ -166,3 +166,5 @@ section h2 { font-size: clamp(28px, 3.4vw, 38px); letter-spacing: -0.02em; margi
   :root:not([data-theme="light"]) .theme-btn .t-dark { display: none; }
   :root:not([data-theme="light"]) .theme-btn .t-light { display: inline-flex; }
 }
+#download .section-lead { margin-bottom: 10px; }
+.section-note { text-align: center; color: var(--muted); font-size: 14px; max-width: 620px; margin: 0 auto 36px; line-height: 1.55; }
